@@ -1,0 +1,28 @@
+# 📊 Análisis de Ventas con Power BI
+
+## 🚀 Objetivo
+Identificar oportunidades para aumentar ventas en distintas regiones.
+
+## 📂 Dataset
+- Fuente: Kaggle / empresa ficticia
+- Datos: ventas, clientes, productos
+
+## 🧠 Proceso
+- Limpieza de datos (Power Query / SQL)
+- Modelado de datos
+- Creación de métricas con DAX
+
+## 📊 Dashboard
+👉 https://app.powerbi.com/links/azp3SBH9lf?ctid=f39597e1-0480-4208-85ca-e101d1a28ea0&pbi_source=linkShare&bookmarkGuid=c76c0c4e-9bcc-4a18-80f3-1aebf8bb25ae
+
+## 🔍 Insights clave
+- Región X genera más ingresos pero menos clientes
+- Producto Y tiene alta rentabilidad
+
+## 🛠️ Tecnologías
+- Power BI
+- Excel
+
+## 💡 Lo que aprendí
+- Mejoré en DAX
+- Entendí mejor modelado de datos
